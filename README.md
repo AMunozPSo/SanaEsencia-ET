@@ -217,7 +217,8 @@ En esta sección se incorporarán capturas reales de las pantallas principales p
 ![mensajeriapt1](docs/imagenes/mensajeriapt1.jpg)
 ![mensajeriapt2](docs/imagenes/mensajeriapt2.jpg)
 17. Ubicación y recorrido hacia el centro.
-
+![Ubicacionpt1](docs/imagenes/ubicacionpt1.jpg)
+![Ubicacionpt2](docs/imagenes/ubicacionpt2.jpg)
 ## 13. Conclusión
 
 El desarrollo de Centro SanaEsencia permitió implementar una aplicación móvil orientada a facilitar la gestión de servicios y reservas de un centro de atención.
