@@ -205,16 +205,17 @@ En esta sección se incorporarán capturas reales de las pantallas principales p
 
 1. Pantalla de inicio de sesión.
    ![Inicio de sesión](docs/imagenes/login.jpg)
-3. Pantalla de registro.
+2. Pantalla de registro
+3. ![Registro](docs/imagenes/registro.jpg)
 4. Pantalla principal.
-5. Catálogo de servicios.
-6. Selección de profesionales.
-7. Agenda y disponibilidad.
-8. Confirmación de una reserva.
-9. Administración de citas.
-10. Perfil de usuario.
-11. Mensajería.
-12. Ubicación y recorrido hacia el centro.
+   ![Inicio](docs/imagenes/inicio.jpg)
+6. Catálogo de servicios.
+ ![Catalogo](docs/imagenes/catalogo.jpg)
+13. Perfil de usuario.
+ ![ Perfil](docs/imagenes/perfil.jpg)
+15. Mensajería.
+
+17. Ubicación y recorrido hacia el centro.
 
 ## 13. Conclusión
 
