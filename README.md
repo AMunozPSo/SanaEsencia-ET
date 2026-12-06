@@ -212,9 +212,10 @@ En esta sección se incorporarán capturas reales de las pantallas principales p
 6. Catálogo de servicios.
  ![Catalogo](docs/imagenes/catalogo.jpg)
 13. Perfil de usuario.
- ![ Perfil](docs/imagenes/perfil.jpg)
+![Perfil](docs/imagenes/perfil.jpg)
 15. Mensajería.
-
+![mensajeriapt1](docs/imagenes/mensajeriapt1.jpg)
+![mensajeriapt2](docs/imagenes/mensajeriapt2.jpg)
 17. Ubicación y recorrido hacia el centro.
 
 ## 13. Conclusión
