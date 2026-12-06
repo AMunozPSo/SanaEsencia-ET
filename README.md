@@ -201,19 +201,20 @@ Estos porcentajes corresponden a los paquetes de lógica considerados en el info
 
 En esta sección se incorporarán capturas reales de las pantallas principales para mostrar el funcionamiento de la aplicación.
 
-Se recomienda incluir:
+
 
 1. Pantalla de inicio de sesión.
-2. Pantalla de registro.
-3. Pantalla principal.
-4. Catálogo de servicios.
-5. Selección de profesionales.
-6. Agenda y disponibilidad.
-7. Confirmación de una reserva.
-8. Administración de citas.
-9. Perfil de usuario.
-10. Mensajería.
-11. Ubicación y recorrido hacia el centro.
+   ![Inicio de sesión](docs/imagenes/login.png)
+3. Pantalla de registro.
+4. Pantalla principal.
+5. Catálogo de servicios.
+6. Selección de profesionales.
+7. Agenda y disponibilidad.
+8. Confirmación de una reserva.
+9. Administración de citas.
+10. Perfil de usuario.
+11. Mensajería.
+12. Ubicación y recorrido hacia el centro.
 
 ## 13. Conclusión
 
