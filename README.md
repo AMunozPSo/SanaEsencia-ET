@@ -204,7 +204,7 @@ En esta sección se incorporarán capturas reales de las pantallas principales p
 
 
 1. Pantalla de inicio de sesión.
-   ![Inicio de sesión](docs/imagenes/login.png)
+   ![Inicio de sesión](docs/imagenes/login.jpg)
 3. Pantalla de registro.
 4. Pantalla principal.
 5. Catálogo de servicios.
